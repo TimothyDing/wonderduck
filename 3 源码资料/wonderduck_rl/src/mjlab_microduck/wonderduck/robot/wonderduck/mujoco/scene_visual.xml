@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="biped_inference_scene">
+  <include file="robot.xml" />
+  <visual>
+    <headlight diffuse="0.55 0.55 0.55" ambient="0.25 0.25 0.25" specular="0.05 0.05 0.05" />
+    <rgba haze="0.09 0.13 0.16 1" />
+  </visual>
+  <asset>
+    <texture name="inference_sky" type="skybox" builtin="gradient" rgb1="0.11 0.35 0.54" rgb2="0.02 0.05 0.13" width="512" height="3072" />
+    <texture name="inference_floor_texture" type="2d" builtin="checker" mark="edge" rgb1="0.04 0.18 0.27" rgb2="0.015 0.06 0.11" markrgb="0.14 0.82 0.82" width="512" height="512" />
+    <material name="inference_floor" texture="inference_floor_texture" texuniform="true" texrepeat="6 6" reflectance="0.12" />
+  </asset>
+  <worldbody>
+    <geom name="ground" type="plane" size="0 0 0.1" friction="1 0.005 0.0001" material="inference_floor" />
+    <light name="key_light" pos="0 -1 2" directional="true" />
+    <light name="fill_light" pos="-1 1 1.5" directional="true" diffuse="0.48 0.31 0.16" specular="0 0 0" />
+    <camera name="overview" pos="0.5 -0.7 0.35" xyaxes="0.8 0.6 0  -0.2 0.3 0.9" />
+  </worldbody>
+  <keyframe>
+    <key name="home" qpos="0 0 0.111848115018488 1 0 0 0 -0.010737865515 -0.073631077819 -0.386563158547 0 0.386563158547182 0.411106851153 0.349747619638 0 0 0.010737865515 0.073631077819 0.386563158547 0 -0.386563158547182" ctrl="-0.010737865515 -0.073631077819 -0.386563158547 0 0.386563158547182 0.411106851153 0.349747619638 0 0 0.010737865515 0.073631077819 0.386563158547 0 -0.386563158547182" />
+  </keyframe>
+</mujoco>

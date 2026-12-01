@@ -1,0 +1,27 @@
+# ── macOS 系统文件 ──
+.DS_Store
+
+# ── 超大二进制：超出 GitHub 单文件 100 MB 上限，不进 git ──
+# 系统镜像（8.3 GB）与机械造型文件（449 MB）
+*.img
+*.stp
+
+# ── 3D 网格与模型权重：走 GitHub Release 附件 ──
+*.obj
+*.stl
+*.glb
+*.pt
+*.onnx
+*.onnx.data
+
+# ── 二进制分发物：走 GitHub Release 附件 ──
+*.exe
+*.msi
+*.apk
+*.dll
+*.dat
+
+# ── 重复内容 ──
+# 该训练工程包 src/ 与 3 源码资料/wonderduck_rl 重复（374 个文件、309 MB 完全相同），
+# 其独有的 model/ 与 logs/ 一并走 Release 附件
+/2 软件工具/5 模型训练工程包/

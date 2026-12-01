@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="biped_training_scene">
+  <include file="robot.xml" />
+  <worldbody>
+    <geom name="ground" type="plane" size="0 0 0.1" friction="1 0.005 0.0001" />
+    <light name="key_light" pos="0 -1 2" directional="true" />
+    <camera name="overview" pos="0.5 -0.7 0.35" xyaxes="0.8 0.6 0  -0.2 0.3 0.9" />
+  </worldbody>
+  <keyframe>
+    <key name="home" qpos="0 0 0.111848115018488 1 0 0 0 -0.010737865515 -0.073631077819 -0.386563158547 0 0.386563158547182 0.411106851153 0.349747619638 0 0 0.010737865515 0.073631077819 0.386563158547 0 -0.386563158547182" ctrl="-0.010737865515 -0.073631077819 -0.386563158547 0 0.386563158547182 0.411106851153 0.349747619638 0 0 0.010737865515 0.073631077819 0.386563158547 0 -0.386563158547182" />
+  </keyframe>
+</mujoco>

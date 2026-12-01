@@ -1,0 +1,23 @@
+{
+  "kt": 0.37865889463616276,
+  "R": 2.693919963478532,
+  "armature": 0.0006311692946518165,
+  "error_gain_ratio": 0.21832355753825228,
+  "max_velocity": 100.0,
+  "firmware_d_gain": 8.020455542842399e-07,
+  "q_offset": -0.058722808482383586,
+  "command_delay": 0.003034389286993531,
+  "friction_base": 0.011422072103829199,
+  "friction_stribeck": 2.1093956920384148e-07,
+  "load_friction_motor": 0.25382862086655317,
+  "load_friction_external": 2.5051782684146206e-06,
+  "load_friction_motor_stribeck": 0.0012258838189231087,
+  "load_friction_external_stribeck": 0.2504883219068844,
+  "load_friction_motor_quad": 0.006000771033187639,
+  "load_friction_external_quad": 0.009995078420909551,
+  "dtheta_stribeck": 0.9802298940666753,
+  "alpha": 0.6551807241305062,
+  "friction_viscous": 0.0017253682942783327,
+  "model": "m6",
+  "actuator": "servo_p"
+}

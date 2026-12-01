@@ -1,0 +1,4 @@
+[submodule "extensions/wonderduck_studio"]
+	path = extensions/wonderduck_studio
+	url = ../wonderduck_studio.git
+	branch = main
