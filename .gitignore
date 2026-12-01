@@ -6,14 +6,6 @@
 *.img
 *.stp
 
-# ── 3D 网格与模型权重：走 GitHub Release 附件 ──
-*.obj
-*.stl
-*.glb
-*.pt
-*.onnx
-*.onnx.data
-
 # ── 二进制分发物：走 GitHub Release 附件 ──
 *.exe
 *.msi
@@ -21,7 +13,8 @@
 *.dll
 *.dat
 
-# ── 重复内容 ──
-# 该训练工程包 src/ 与 3 源码资料/wonderduck_rl 重复（374 个文件、309 MB 完全相同），
-# 其独有的 model/ 与 logs/ 一并走 Release 附件
-/2 软件工具/5 模型训练工程包/
+# ── 训练产物：不随仓库分发（保留在 Release 的 wonderduck-training-kit.zip）──
+/2 软件工具/5 模型训练工程包/wonderduck_rl/logs/
+
+# ── 旧版 RL 工程（2026-11-15 快照），已被 2026-11-26 版取代，不再跟踪 ──
+/3 源码资料/wonderduck_rl/
